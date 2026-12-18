@@ -1,4 +1,4 @@
-[← Илья Мусаев · Все проекты](https://github.com/Bakunin-dev)　 /　 [Следующий кейс · 1С × Perplexity →](https://github.com/Bakunin-dev/Bakunin-dev/blob/main/cases/analytica.md)
+[← Илья Мусаев · Все проекты](https://github.com/Bakunin-dev)　 /　 [Следующий кейс · 1С × Perplexity →](https://github.com/Bakunin-dev/analytica-1s#readme-ov-file)
 
 ![Potter. Из китайского романа в аудиокнигу на русском](assets/potter.svg)
 
@@ -18,4 +18,4 @@
 
 ---
 
-[Обсудить разработку приложения ↗](https://t.me/mia_ops) · [1С × Perplexity →](https://github.com/Bakunin-dev/Bakunin-dev/blob/main/cases/analytica.md)
+[Обсудить разработку приложения ↗](https://t.me/mia_ops) · [1С × Perplexity →](https://github.com/Bakunin-dev/analytica-1s#readme-ov-file)
