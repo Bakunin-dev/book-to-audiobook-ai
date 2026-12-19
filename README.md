@@ -1,4 +1,4 @@
-[← Илья Мусаев · Все проекты](https://github.com/Bakunin-dev)　 /　 [Следующий кейс · 1С × Perplexity →](https://github.com/Bakunin-dev/analytica-1s#readme-ov-file)
+[← Илья Мусаев · Все проекты](https://github.com/Bakunin-dev)　 /　 [Следующий кейс · 1С × AI →](https://github.com/Bakunin-dev/analytica-1s#readme-ov-file)
 
 ![Potter · Book-to-Audiobook AI. Из книги на другом языке в готовую аудиокнигу.](docs/assets/book-to-audiobook-cover-grid.png)
 
@@ -28,4 +28,4 @@
 
 [![Обсудить задачу с Ильёй в Telegram · @mia_ops](docs/assets/contact.png)](https://t.me/mia_ops)
 
-[← Илья Мусаев · Все проекты](https://github.com/Bakunin-dev) · [1С × Perplexity →](https://github.com/Bakunin-dev/analytica-1s#readme-ov-file)
+[← Илья Мусаев · Все проекты](https://github.com/Bakunin-dev) · [1С × AI →](https://github.com/Bakunin-dev/analytica-1s#readme-ov-file)
