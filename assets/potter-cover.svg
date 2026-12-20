@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="368" viewBox="0 0 1200 368" role="img" aria-labelledby="title desc">
+<title id="title">Potter</title>
+<desc id="desc">Перевод китайских книг и озвучка по ролям.</desc>
+<defs>
+  <linearGradient id="base" x2="1" y2=".15"><stop stop-color="#0a192c"/><stop offset="1" stop-color="#102e43"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#23858a" stop-opacity=".44"/><stop offset="1" stop-color="#23858a" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse"><path d="M46 0H0V46" fill="none" stroke="#36576b" opacity=".65"/></pattern>
+</defs>
+<rect width="1200" height="368" fill="url(#base)"/>
+<rect width="1200" height="368" fill="url(#grid)"/>
+<ellipse cx="935" cy="183" rx="310" ry="238" fill="url(#halo)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+ <g font-size="21" font-weight="600" letter-spacing="2.5">
+  <text x="51" y="58" fill="#86e6d6">04</text>
+  <path d="M100 50H150" stroke="#48748a" stroke-width="2"/>
+  <text x="173" y="58" fill="#a8c0d2">DESKTOP AI</text>
+ </g>
+ <text x="47" y="148" fill="#f3f7ff" font-size="76" font-weight="700" letter-spacing="-2">Potter</text>
+ <g font-weight="600" font-size="37" letter-spacing="-.6" fill="#86e6d6">
+  <text x="51" y="210">Перевод китайских книг</text>
+  <text x="51" y="256">и озвучка по ролям</text>
+ </g>
+ <path d="M52 289H612" stroke="#45687e" stroke-width="1.5"/>
+ <text x="51" y="331" fill="#b6cadd" font-size="24">Перевод   ·   Голоса персонажей   ·   Аудиокнига</text>
+</g>
+<g transform="translate(962 184) scale(1.27)"><path d="M-154 -90h12m-6 -6v12" fill="none" stroke="#4a788e" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M142 -90h12m-6 -6v12" fill="none" stroke="#4a788e" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M-154 90h12m-6 -6v12" fill="none" stroke="#4a788e" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M142 90h12m-6 -6v12" fill="none" stroke="#4a788e" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M-116 -57Q-58 -81 0 -51 Q58 -81 116 -57 V63Q52 41 0 73 Q-52 41 -116 63Z" fill="#102d43" stroke="#86e6d6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M0 -51V73M-92 -29q33 -11 70 4m-70 24q33 -11 70 4m-70 24q20 -7 43 -3" fill="none" stroke="#a2bed1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M25 -8v16" fill="none" stroke="#86e6d6" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M38 -20v40" fill="none" stroke="#86e6d6" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M51 -37.5v75" fill="none" stroke="#86e6d6" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M64 -16v32" fill="none" stroke="#86e6d6" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M77 -24v48" fill="none" stroke="#86e6d6" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M90 -9v18" fill="none" stroke="#86e6d6" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g>
+</svg>

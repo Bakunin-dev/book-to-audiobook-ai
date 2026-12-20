@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="394" viewBox="0 0 1200 394" role="img" aria-labelledby="title desc">
+<title id="title">Обсерватория. Одна сцена, три голоса</title>
+<desc id="desc">Рассказчик Мэй погасила свет в обсерватории. Мэй — Видишь огонёк у самого горизонта? Линь — Там же нет ни одного маяка. Мэй — Вот именно.</desc>
+<defs>
+ <linearGradient id="night" x2="1" y2=".22"><stop stop-color="#0a192c"/><stop offset="1" stop-color="#12364b"/></linearGradient>
+</defs>
+<rect width="1200" height="394" rx="20" fill="url(#night)"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+ <path d="M45 34Q58 31 68 37Q78 31 91 34V63Q78 60 68 66Q58 60 45 63ZM68 37V65" stroke="#86e6d6" stroke-width="2.5" stroke-linejoin="round" fill="none"/>
+ <text x="114" y="59" font-size="29" fill="#f3f7ff" font-weight="600">Глава 1  ·  Обсерватория</text>
+ <text x="1150" text-anchor="end" y="57" fill="#a4c1d4" font-size="21" letter-spacing="2">ТРИ ГОЛОСА</text>
+ <path d="M45 88H1155" stroke="#406278" stroke-width="2"/>
+ <g transform="translate(0 132)">
+  <path d="M50 -5v10M57 -10v20M64 -16v32M71 -8v16M78 -20v40M85 -12v24M92 -6v12M99 -9v18M106 -16v32M113 -9v18M120 -5v10M127 -7v14M134 -3v6" fill="none" stroke="#b2c9e5" stroke-width="4" stroke-linecap="round"/>
+  <text x="168" y="9" font-size="26" font-weight="600" fill="#b2c9e5">Рассказчик</text>
+  <text x="382" y="10" font-size="30" fill="#f3f7ff">Мэй погасила свет в обсерватории.</text>
+ </g>
+ <g transform="translate(0 200)">
+  <path d="M50 -4v8M57 -10v20M64 -20v40M71 -13v26M78 -9v18M85 -14v28M92 -6v12M99 -5v10M106 -10v20M113 -17v34M120 -12v24M127 -7v14M134 -4v8" fill="none" stroke="#86e6d6" stroke-width="4" stroke-linecap="round"/>
+  <text x="168" y="9" font-size="26" font-weight="600" fill="#86e6d6">Мэй</text>
+  <text x="382" y="10" font-size="30" fill="#f3f7ff">— Видишь огонёк у самого горизонта?</text>
+ </g>
+ <g transform="translate(0 268)">
+  <path d="M50 -5v10M57 -9v18M64 -12v24M71 -6v12M78 -11v22M85 -20v40M92 -16v32M99 -7v14M106 -13v26M113 -8v16M120 -6v12M127 -9v18M134 -4v8" fill="none" stroke="#ffcf8e" stroke-width="4" stroke-linecap="round"/>
+  <text x="168" y="9" font-size="26" font-weight="600" fill="#ffcf8e">Линь</text>
+  <text x="382" y="10" font-size="30" fill="#f3f7ff">— Там же нет ни одного маяка.</text>
+ </g>
+ <g transform="translate(0 336)">
+  <path d="M50 -4v8M57 -10v20M64 -20v40M71 -13v26M78 -9v18M85 -14v28M92 -6v12M99 -5v10M106 -10v20M113 -17v34M120 -12v24M127 -7v14M134 -4v8" fill="none" stroke="#86e6d6" stroke-width="4" stroke-linecap="round"/>
+  <text x="168" y="9" font-size="26" font-weight="600" fill="#86e6d6">Мэй</text>
+  <text x="382" y="10" font-size="30" fill="#f3f7ff">— Вот именно.</text>
+ </g>
+</g>
+</svg>
